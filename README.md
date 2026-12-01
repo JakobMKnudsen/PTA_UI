@@ -11,6 +11,10 @@ https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=dow
 
 https://www.wch-ic.com/downloads/CH341SER_EXE.html
 
+## Wiring if they get pulled out
+
+![Only A and B actually matter](Medier.jfif)
+
 ## Capture Modes
 
 The app has three capture modes controlled by the Log Mode selector.
