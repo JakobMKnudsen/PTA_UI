@@ -13,7 +13,7 @@ https://www.wch-ic.com/downloads/CH341SER_EXE.html
 
 ## Wiring if they get pulled out
 
-![Only A and B actually matter](Medier.jfif)
+![Only A and B actually matter](pta.png)
 
 ## Capture Modes
 
